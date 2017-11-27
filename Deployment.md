@@ -2,6 +2,8 @@
 Rocket runs in a Docker container on a VLing server running Ubuntu. The database also runs in a Docker container on the same host. Rocket is deployed each time a commit is pushed to a git repo located on the server, for which an SSH key is needed.
 
 ## Docker Setup
+_This section is for reference or for when moving Rocket to a new server. On the current VLing server, Docker is already setup._
+
 Rocket requires Docker be installed on the server it is deployed to. Follow instructions [here](https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/) to install.  
 
 Once Docker is installed, we must create some resources for Rocket and the database.  
