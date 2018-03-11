@@ -18,9 +18,8 @@ To get help using a specific command use
 
 ### Options
 
-Pass options with --<option>=`<value>`
+Pass options with --<myoption>=`<value>`
 
-<option>
 ```
 @rocket set --name=`Bruno Bachmann`
 ```
