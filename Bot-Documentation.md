@@ -20,7 +20,7 @@ To get help using a specific command use
 
 Pass options with --<option>=`<value>`
 
-
+<option>
 ```
 @rocket set --name=`Bruno Bachmann`
 ```
